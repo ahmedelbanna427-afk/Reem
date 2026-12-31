@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>كل سنة وإحنا مع بعض يا ريمو 💜</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f3e8ff 0%, #e9d5ff 50%, #d8b4fe 100%);
+      color: #4c1d95;
+      min-height: 100vh;
+      padding: 20px 15px 60px;
+      text-align: center;
+      overflow-x: hidden;
+    }
+    .container {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    .header-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      padding: 25px 20px;
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(109, 40, 217, 0.15);
+      margin-bottom: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+    h1 {
+      font-size: 26px;
+      color: #6d28d9;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      font-size: 15px;
+      color: #7c3aed;
+      line-height: 1.5;
+    }
+    .counters-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .counter-box {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 16px;
+      border-radius: 18px;
+      box-shadow: 0 6px 20px rgba(109, 40, 217, 0.1);
+    }
+    .counter-title {
+      font-size: 14px;
+      color: #6d28d9;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .time-units {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      direction: ltr;
+    }
+    .unit {
+      background: #f3e8ff;
+      color: #5b21b6;
+      padding: 8px 6px;
+      border-radius: 12px;
+      min-width: 60px;
+      font-weight: bold;
+    }
+    .unit span {
+      display: block;
+      font-size: 18px;
+    }
+    .unit small {
+      font-size: 11px;
+      font-weight: normal;
+      color: #7c3aed;
+    }
+    .music-card {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 15px;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(109, 40, 217, 0.1);
+      margin-bottom: 20px;
+    }
+    .music-title {
+      font-size: 15px;
+      font-weight: bold;
+      color: #6d28d9;
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-size: 20px;
+      color: #5b21b6;
+      margin: 25px 0 15px;
+      font-weight: bold;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 25px;
+    }
+    .photo-card {
+      background: white;
+      padding: 5px;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(109, 40, 217, 0.12);
+    }
+    .photo-card img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+    .btn-letter {
+      background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+      color: white;
+      border: none;
+      padding: 16px 32px;
+      border-radius: 30px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 8px 25px rgba(109, 40, 217, 0.35);
+      transition: transform 0.2s;
+      width: 100%;
+      max-width: 300px;
+    }
+    .btn-letter:active {
+      transform: scale(0.96);
+    }
+    #letter-box {
+      display: none;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 25px 20px;
+      border-radius: 22px;
+      margin-top: 20px;
+      box-shadow: 0 10px 30px rgba(109, 40, 217, 0.18);
+      text-align: right;
+      line-height: 1.9;
+      font-size: 16px;
+      color: #4c1d95;
+      border: 2px solid #d8b4fe;
+      animation: fadeIn 0.8s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 22px;
+      pointer-events: none;
+      animation: floatUp 4s linear forwards;
+      z-index: 999;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-105vh) scale(1.5); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="header-card">
+      <h1>كل سنة وإحنا مع بعض يا ريمو 💜</h1>
+      <p class="subtitle">أحلى سنة عدت في حياتي وإنتِ معايا وجنبي، ويا رب العمر كله سوا ✨</p>
+    </div>
+
+    <div class="counters-grid">
+      <div class="counter-box">
+        <div class="counter-title">من أول يوم اتكلمنا فيه (1 / 1 / 2026)</div>
+        <div class="time-units" id="counter1"></div>
+      </div>
+      <div class="counter-box">
+        <div class="counter-title">من أول يوم ارتبطنا فيه (28 / 1 / 2026)</div>
+        <div class="time-units" id="counter2"></div>
+      </div>
+    </div>
+
+    <div class="music-card">
+      <div class="music-title">أغنيتنا (تملي معاك - عمرو دياب) 🎶</div>
+      <iframe width="100%" height="110" style="border-radius:12px;"
+        src="https://www.youtube.com/embed/EgmXTmj62ic?rel=0"
+        title="تملي معاك" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="section-title">أحلى ذكرياتنا سوا 📸</div>
+    <div class="gallery">
+      <div class="photo-card"><img src="IMG-20260315-WA0098.jpg" alt="1"></div>
+      <div class="photo-card"><img src="IMG-20260704-WA0066.jpg" alt="2"></div>
+      <div class="photo-card"><img src="IMG-20261231-WA0008.jpg" alt="3"></div>
+      <div class="photo-card"><img src="IMG-20261231-WA0009.jpg" alt="4"></div>
+      <div class="photo-card"><img src="IMG-20261231-WA0010.jpg" alt="5"></div>
+      <div class="photo-card"><img src="IMG-20261231-WA0011.jpg" alt="6"></div>
+      <div class="photo-card"><img src="IMG-20261231-WA0012.jpg" alt="7"></div>
+      <div class="photo-card"><img src="IMG-20261231-WA0013.jpg" alt="8"></div>
+      <div class="photo-card"><img src="IMG-20261231-WA0014.jpg" alt="9"></div>
+      <div class="photo-card"><img src="IMG-20261231-WA0015.jpg" alt="10"></div>
+    </div>
+
+    <button class="btn-letter" onclick="openLetter()">افتحي الجواب يا ريمو 💌</button>
+
+    <div id="letter-box">
+      ريمو يا احلي حاجه حصلتلي السنه دي هيا انت  و احلي حاجه حصلتلي في حياتي كل سنه و انتي طيبه يا قلبي كل سنه و احنا مع بعض يا روحي كل سنه و انت دايما جنبي و معايا كل سنه و انت احلي و اجمل واحده شوفتها في حياتي كل سنه و انت دايما جنبي و سندي و بتشجعيني دايما و معايا في كل حاجه كل سنه و انا دايما فخور بيكي و دايما رقم واحد بالنسبالي ربنا يخليكي ليا يا روحي و تفضلي جنبي طول السنين الجايه و عمري كله عشان انا بحبك و بموت فيكي و بعشقك انت متعرفيش بحبك قد اي و الله و بحب قلقك عليا و خوفك عليا و طول ما انت معايا بجد انا دايما مبسوط و فرحان و لما بسمع صوتك بحس بالراحه عدي سنه علينا و دي من احلي سنين حياتي عشان انتي معايا فيها و نفضل سوا طول العمر باذن الله 
+      <br><br>
+      و عايزك تعرفي انتي اغلي حاجه في حياتي و الله بحبك اوي بجد ♥️♥️♥️♥️♥️♥️
+    </div>
+  </div>
+
+  <script>
+    function updateCounter(targetDateStr, elementId) {
+      const start = new Date(targetDateStr).getTime();
+      const now = new Date().getTime();
+      const diff = Math.max(0, now - start);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+      document.getElementById(elementId).innerHTML = `
+        <div class="unit"><span>${days}</span><small>يوم</small></div>
+        <div class="unit"><span>${hours}</span><small>ساعة</small></div>
+        <div class="unit"><span>${mins}</span><small>دقيقة</small></div>
+        <div class="unit"><span>${secs}</span><small>ثانية</small></div>
+      `;
+    }
+
+    setInterval(() => {
+      updateCounter("2026-01-01T00:00:00", "counter1");
+      updateCounter("2026-01-28T00:00:00", "counter2");
+    }, 1000);
+
+    updateCounter("2026-01-01T00:00:00", "counter1");
+    updateCounter("2026-01-28T00:00:00", "counter2");
+
+    function openLetter() {
+      const box = document.getElementById("letter-box");
+      box.style.display = "block";
+      box.scrollIntoView({ behavior: "smooth", block: "center" });
+      for (let i = 0; i < 25; i++) {
+        setTimeout(createHeart, i * 150);
+      }
+    }
+
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerText = Math.random() > 0.5 ? "💜" : "🤍";
+      heart.style.left = Math.random() * 95 + "vw";
+      heart.style.animationDuration = (Math.random() * 2 + 3) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 5000);
+    }
+  </script>
+</body>
+</html>
